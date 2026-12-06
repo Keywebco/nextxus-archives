@@ -9,8 +9,8 @@ The historical record of the NextXus HumanCodex Federation: dated builds, launch
 
 ## Live
 
-https://keywebco.github.io/nextxus-archives/
+https://next-xus.net/nextxus-archives/
 
 ---
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).
