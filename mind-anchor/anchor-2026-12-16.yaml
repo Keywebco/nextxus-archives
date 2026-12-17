@@ -1,0 +1,24 @@
+# External anchor checkpoint for the clean mind (Keywebco/nextxus-brain mind/).
+# Lives OUTSIDE the mind branch/repo so a coordinated rewrite of
+# ledger+index+seed inside nextxus-brain cannot also rewrite this
+# checkpoint in the same act. verify.py --anchor-file checks that the
+# anchored ledger prefix still exists byte-for-byte in the live ledger.
+# Update by appending a NEW checkpoint file (anchor-YYYY-MM-DD.yaml),
+# never by editing an old checkpoint. Amend never delete.
+anchor_version: 1
+checkpoint_date: "2026-12-16"
+actor: "Pontus (Regent), Roger direction 2026-12-16 (M1 proceed)"
+mind:
+  repo: "Keywebco/nextxus-brain"
+  path: "mind"
+  brain_commit: "8f51ab08877c3b54b2e86a4c75740b75d57cbd46"
+  status: "M0 scaffold merged (PR #36 774f9e2, PR #37 8f51ab0); scaffold not cutover"
+ledger:
+  entries: 3
+  head_hash: "8fedc37d4fbe9c6f3d464890979a97e123b585e8bf3c0978f4323a2afdedaaa3"
+seed:
+  path: "mind/seed/seed.yaml"
+  sha256: "ac729d45851c123c31943dbd1dfa4446fdde83ed76ae95fdf7d408a16467ae48"
+  regenerator: "mind/seed/seed.py"
+  regenerator_sha256: "d908c3c413bf80cb83e4a048fdd392e7774c129e0bde735b2d6b5199e2fa1c22"
+rule: "anchored ledger prefix must remain exact; new entries append after it and are anchored at the next checkpoint"
